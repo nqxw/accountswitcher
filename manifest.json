@@ -1,0 +1,11 @@
+{
+    "name": "Account Switcher",
+    "description": "Unlocks Discord's own multi-account switcher on your phone, like the desktop one, and lists your accounts with avatars and status.",
+    "authors": [
+        {
+            "name": "sy"
+        }
+    ],
+    "main": "index.js",
+    "hash": "5f2e7034b85a4819be123b5a1394b4503918eaa42fb4ebfda4926bdd63ba356c"
+}
